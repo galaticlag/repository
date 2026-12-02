@@ -464,6 +464,29 @@
       "versionDate": "2026-11-25",
       "downloadURL": "https://github.com/galaticlag/repository/releases/download/xr-ios-v1.1.2/xr-1.1.2.ipa",
       "size": 49160366
+    },
+    {
+      "name": "Fanion TEST",
+      "bundleIdentifier": "com.fanion.app.staging",
+      "developerName": "galaticlag",
+      "subtitle": "Test version of Fanion (test server, fictitious data)",
+      "localizedDescription": "Pre-release test version of Fanion. It talks to a test server with fictitious events. Not for everyday use.",
+      "iconURL": "https://galaticlag.github.io/repository/icons/fnt.png",
+      "tintColor": "347965",
+      "versions": [
+        {
+          "version": "0.0.1",
+          "buildVersion": "2612021033",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/fnt-ios-v0.0.1/fnt-0.0.1.ipa",
+          "size": 9950931,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.0.1",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/fnt-ios-v0.0.1/fnt-0.0.1.ipa",
+      "size": 9950931
     }
   ],
   "news": []
