@@ -122,29 +122,6 @@
       "size": 9950931
     },
     {
-      "name": "Fanion",
-      "bundleIdentifier": "com.fanion.app",
-      "developerName": "galaticlag",
-      "subtitle": "Local events, outings and community alerts near you",
-      "localizedDescription": "Discover and share local events around you: concerts, festivals, markets, shows, family outings, sports and garage sales. Snap a poster with AI to create events in seconds, vote hot or cold, and export favorites to your calendar.",
-      "iconURL": "https://galaticlag.github.io/repository/icons/fn.png",
-      "tintColor": "347965",
-      "versions": [
-        {
-          "version": "0.1.1",
-          "buildVersion": "2612021120",
-          "date": "2026-12-02",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v0.1.1/fn-0.1.1.ipa",
-          "size": 9951995,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.1.1",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v0.1.1/fn-0.1.1.ipa",
-      "size": 9951995
-    },
-    {
       "name": "Indie Office",
       "bundleIdentifier": "com.indie-office.app",
       "developerName": "galaticlag",
@@ -529,6 +506,37 @@
       "versionDate": "2026-12-09",
       "downloadURL": "https://github.com/galaticlag/repository/releases/download/rp-ios-v1.2.0/rp-1.2.0.ipa",
       "size": 14278333
+    },
+    {
+      "name": "Fanion",
+      "bundleIdentifier": "com.fanion.app",
+      "developerName": "galaticlag",
+      "subtitle": "Local events, outings and community alerts near you",
+      "localizedDescription": "Discover and share local events around you: concerts, festivals, markets, shows, family outings, sports and garage sales. Snap a poster with AI to create events in seconds, vote hot or cold, and export favorites to your calendar.",
+      "iconURL": "https://galaticlag.github.io/repository/icons/fn.png",
+      "tintColor": "347965",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2612111648",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v1.0.1/fn-1.0.1.ipa",
+          "size": 10576789,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "2612021120",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v0.1.1/fn-0.1.1.ipa",
+          "size": 9951995,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v1.0.1/fn-1.0.1.ipa",
+      "size": 10576789
     }
   ],
   "news": []
