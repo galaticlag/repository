@@ -517,6 +517,14 @@
       "tintColor": "347965",
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "2612150837",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v1.0.3/fn-1.0.3.ipa",
+          "size": 10586977,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "2612141711",
           "date": "2026-12-14",
@@ -541,10 +549,10 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.0.2",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v1.0.2/fn-1.0.2.ipa",
-      "size": 10586497
+      "version": "1.0.3",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/fn-ios-v1.0.3/fn-1.0.3.ipa",
+      "size": 10586977
     }
   ],
   "news": []
