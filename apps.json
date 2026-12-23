@@ -477,6 +477,14 @@
       "tintColor": "FF7A59",
       "versions": [
         {
+          "version": "1.2.9",
+          "buildVersion": "2612231811",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.9/mc-1.2.9.ipa",
+          "size": 11492504,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.8",
           "buildVersion": "2612231020",
           "date": "2026-12-23",
@@ -547,20 +555,12 @@
           "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.1.0/mc-1.1.0.ipa",
           "size": 11061127,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "2609251117",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.0.2/mc-1.0.2.ipa",
-          "size": 9102124,
-          "minOSVersion": "16.0"
         }
       ],
-      "version": "1.2.8",
+      "version": "1.2.9",
       "versionDate": "2026-12-23",
-      "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.8/mc-1.2.8.ipa",
-      "size": 11471188
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.9/mc-1.2.9.ipa",
+      "size": 11492504
     }
   ],
   "news": []
