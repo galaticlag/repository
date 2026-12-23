@@ -168,101 +168,6 @@
       "size": 12367053
     },
     {
-      "name": "Free Metadata Cleaner",
-      "bundleIdentifier": "com.freemetadatacleaner.app",
-      "developerName": "galaticlag",
-      "subtitle": "Remove photo and video metadata",
-      "localizedDescription": "Inspect and remove metadata from photos and videos, entirely on your device.",
-      "iconURL": "https://galaticlag.github.io/repository/icons/mc.png",
-      "tintColor": "FF7A59",
-      "versions": [
-        {
-          "version": "1.2.7",
-          "buildVersion": "2612081357",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.7/mc-1.2.7.ipa",
-          "size": 11321207,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.6",
-          "buildVersion": "2612081015",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.6/mc-1.2.6.ipa",
-          "size": 11347986,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.5",
-          "buildVersion": "2612071623",
-          "date": "2026-12-07",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.5/mc-1.2.5.ipa",
-          "size": 11347983,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.4",
-          "buildVersion": "2611201924",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.4/mc-1.2.4.ipa",
-          "size": 11341258,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.3",
-          "buildVersion": "2611201816",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.3/mc-1.2.3.ipa",
-          "size": 11343472,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.2",
-          "buildVersion": "2611200928",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.2/mc-1.2.2.ipa",
-          "size": 11347987,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "2611192006",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.1/mc-1.2.1.ipa",
-          "size": 11347985,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "2611040851",
-          "date": "2026-11-04",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.1.0/mc-1.1.0.ipa",
-          "size": 11061127,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.2",
-          "buildVersion": "2609251117",
-          "date": "2026-09-25",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.0.2/mc-1.0.2.ipa",
-          "size": 9102124,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.0.2",
-          "buildVersion": "2609242011",
-          "date": "2026-09-24",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v0.0.2/mc-0.0.2.ipa",
-          "size": 9099480,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "1.2.7",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.7/mc-1.2.7.ipa",
-      "size": 11321207
-    },
-    {
       "name": "Little Relay",
       "bundleIdentifier": "com.littlerelay.app",
       "developerName": "galaticlag",
@@ -561,6 +466,101 @@
       "versionDate": "2026-12-20",
       "downloadURL": "https://github.com/galaticlag/repository/releases/download/cb-ios-v1.3.3/cb-1.3.3.ipa",
       "size": 4889346
+    },
+    {
+      "name": "Free Metadata Cleaner",
+      "bundleIdentifier": "com.freemetadatacleaner.app",
+      "developerName": "galaticlag",
+      "subtitle": "Remove photo and video metadata",
+      "localizedDescription": "Inspect and remove metadata from photos and videos, entirely on your device.",
+      "iconURL": "https://galaticlag.github.io/repository/icons/mc.png",
+      "tintColor": "FF7A59",
+      "versions": [
+        {
+          "version": "1.2.8",
+          "buildVersion": "2612231020",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.8/mc-1.2.8.ipa",
+          "size": 11471188,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.7",
+          "buildVersion": "2612081357",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.7/mc-1.2.7.ipa",
+          "size": 11321207,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.6",
+          "buildVersion": "2612081015",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.6/mc-1.2.6.ipa",
+          "size": 11347986,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.5",
+          "buildVersion": "2612071623",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.5/mc-1.2.5.ipa",
+          "size": 11347983,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.4",
+          "buildVersion": "2611201924",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.4/mc-1.2.4.ipa",
+          "size": 11341258,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.3",
+          "buildVersion": "2611201816",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.3/mc-1.2.3.ipa",
+          "size": 11343472,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.2",
+          "buildVersion": "2611200928",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.2/mc-1.2.2.ipa",
+          "size": 11347987,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.2.1",
+          "buildVersion": "2611192006",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.1/mc-1.2.1.ipa",
+          "size": 11347985,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "2611040851",
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.1.0/mc-1.1.0.ipa",
+          "size": 11061127,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.2",
+          "buildVersion": "2609251117",
+          "date": "2026-09-25",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.0.2/mc-1.0.2.ipa",
+          "size": 9102124,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.2.8",
+      "versionDate": "2026-12-23",
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/mc-ios-v1.2.8/mc-1.2.8.ipa",
+      "size": 11471188
     }
   ],
   "news": []
