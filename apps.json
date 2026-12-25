@@ -4,101 +4,6 @@
   "website": "https://galaticlag.github.io/repository/",
   "apps": [
     {
-      "name": "SafeShare Vault",
-      "bundleIdentifier": "net.pixeon.vault",
-      "developerName": "galaticlag",
-      "subtitle": "Encrypted vault for your documents, with protected sharing",
-      "localizedDescription": "Keeps personal documents encrypted on your phone. Shares a copy with a watermark and no hidden metadata. No account, no network.",
-      "iconURL": "https://galaticlag.github.io/repository/icons/qk.png",
-      "tintColor": "347965",
-      "versions": [
-        {
-          "version": "1.1.7",
-          "buildVersion": "2611231631",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.7/qk-1.1.7.ipa",
-          "size": 15270925,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.6",
-          "buildVersion": "2611231618",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.6/qk-1.1.6.ipa",
-          "size": 15270924,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.5",
-          "buildVersion": "2611231510",
-          "date": "2026-11-23",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.5/qk-1.1.5.ipa",
-          "size": 15270926,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.2",
-          "buildVersion": "2611191712",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.2/qk-1.1.2.ipa",
-          "size": 15224870,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "2611191430",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.0/qk-1.1.0.ipa",
-          "size": 15223353,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.3",
-          "buildVersion": "2611071108",
-          "date": "2026-11-07",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.0.3/qk-1.0.3.ipa",
-          "size": 13355426,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "2610110803",
-          "date": "2026-10-11",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.0.0/qk-1.0.0.ipa",
-          "size": 13322281,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.9",
-          "buildVersion": "2610061536",
-          "date": "2026-10-06",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v0.0.9/qk-0.0.9.ipa",
-          "size": 13242673,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.8",
-          "buildVersion": "2610051544",
-          "date": "2026-10-05",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v0.0.8/qk-0.0.8.ipa",
-          "size": 13244659,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.0.6",
-          "buildVersion": "2610011825",
-          "date": "2026-10-01",
-          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v0.0.6/qk-0.0.6.ipa",
-          "size": 11939316,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.1.7",
-      "versionDate": "2026-11-23",
-      "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.7/qk-1.1.7.ipa",
-      "size": 15270925
-    },
-    {
       "name": "Fanion TEST",
       "bundleIdentifier": "com.fanion.app.staging",
       "developerName": "galaticlag",
@@ -561,6 +466,101 @@
       "versionDate": "2026-12-25",
       "downloadURL": "https://github.com/galaticlag/repository/releases/download/rp-ios-v1.2.1/rp-1.2.1.ipa",
       "size": 14906506
+    },
+    {
+      "name": "SafeShare Vault",
+      "bundleIdentifier": "net.pixeon.vault",
+      "developerName": "galaticlag",
+      "subtitle": "Encrypted vault for your documents, with protected sharing",
+      "localizedDescription": "Keeps personal documents encrypted on your phone. Shares a copy with a watermark and no hidden metadata. No account, works offline.",
+      "iconURL": "https://galaticlag.github.io/repository/icons/qk.png",
+      "tintColor": "347965",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "2612252232",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.2.0/qk-1.2.0.ipa",
+          "size": 15100027,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.7",
+          "buildVersion": "2611231631",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.7/qk-1.1.7.ipa",
+          "size": 15270925,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.6",
+          "buildVersion": "2611231618",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.6/qk-1.1.6.ipa",
+          "size": 15270924,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.5",
+          "buildVersion": "2611231510",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.5/qk-1.1.5.ipa",
+          "size": 15270926,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.2",
+          "buildVersion": "2611191712",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.2/qk-1.1.2.ipa",
+          "size": 15224870,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.1.0",
+          "buildVersion": "2611191430",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.1.0/qk-1.1.0.ipa",
+          "size": 15223353,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.3",
+          "buildVersion": "2611071108",
+          "date": "2026-11-07",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.0.3/qk-1.0.3.ipa",
+          "size": 13355426,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "2610110803",
+          "date": "2026-10-11",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.0.0/qk-1.0.0.ipa",
+          "size": 13322281,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.0.9",
+          "buildVersion": "2610061536",
+          "date": "2026-10-06",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v0.0.9/qk-0.0.9.ipa",
+          "size": 13242673,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.0.8",
+          "buildVersion": "2610051544",
+          "date": "2026-10-05",
+          "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v0.0.8/qk-0.0.8.ipa",
+          "size": 13244659,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.2.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://github.com/galaticlag/repository/releases/download/qk-ios-v1.2.0/qk-1.2.0.ipa",
+      "size": 15100027
     }
   ],
   "news": []
